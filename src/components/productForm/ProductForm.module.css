@@ -1,0 +1,25 @@
+.productCreateForm_container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formStyle {
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    margin: 20px;
+    padding: 1.5rem;
+    border-top: 8px solid var(--color7);
+    border-radius: 8px;
+    gap: 16px;
+    background-color: var(--color1);
+}
+
+.formStyle .button{
+    display: flex;    
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,12 @@
+.principal_container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 0px 20px 20px 20px;
+}
+
+.title_container h1{
+    text-align: center;
+    color: var(--color3);
+    margin: 10px 0px 0px 0px;
+}

@@ -1,0 +1,93 @@
+/*******************************************************************/
+.principalListContainer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /*for scroll*/
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+
+.listContainer {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 0px 20px 0px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: var(--color1);
+    border-top: 8px solid var(--color7);
+    align-self: center;
+    /*for scroll*/
+    min-width: 360px;
+    flex-shrink: 0;
+
+    p {
+        text-align: center;
+        gap: 0;
+    }
+}
+
+.listTitle {
+    display: flex;
+
+    .title {
+        width: 200px;
+        text-align: center;
+        font-weight: 600;
+        padding: 8px;
+        background-color: var(--color7);
+        border-bottom: 1px solid var(--color1);
+    }
+}
+
+.listData {
+    display: flex;
+    border-bottom: 1px solid var(--color1);
+
+    .data {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 200px;
+        padding: 4px;
+        background-color: var(--color7);
+        border-right: 1px solid var(--color1);
+
+        /*evitar desbordamientos de texto*/
+        white-space: normal;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        text-align: center;
+    }
+
+    img{
+        width: 60px;
+        cursor: pointer;
+    }
+}
+
+/**/
+.modalImagen {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .8);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+}
+
+.imagenGrande {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}

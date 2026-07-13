@@ -1,0 +1,26 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 10px;
+    max-width: 900px;
+    border: 1px solid red;
+}
+
+/* FOTO */
+.foto{
+    border: 5px solid black;
+    min-height: 200px;
+}
+
+/* DETALLE */
+.detalle{
+    border: 5px solid black;
+    min-height: 420px;
+    grid-row: span 2;
+}
+
+/* CARACTERISTICAS */
+.caracteristicas{
+    border: 5px solid black;
+    min-height: 200px;
+}

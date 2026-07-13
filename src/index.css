@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    color: var(--color0);
+    background-color: var(--color5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--color6);
+}
+
+input {
+    width: 100%;
+    padding: 10px 13px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    background-color: var(--colorW);
+    border: 2px solid var(--color3);
+    font-size: 1rem;
+}
+
+input:focus {
+    border: 2px solid var(--color2);
+    box-shadow: 4px 0px 8px var(--color2);
+    background-color: var(--color8);
+    color: var(--color3);
+
+}
+
+button, .btn_link {
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background-color: var(--color6);
+    font-size: 1rem;
+    margin: 5px 0px;
+    transition: transform 0.1s ease;
+    color: var(--color0);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+button:disabled:hover {
+    transform: none;
+    cursor: not-allowed;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: var(--color7);
+}
+
+.btn_link:hover{
+    cursor: pointer;
+    background-color: var(--color7);
+}
+
+:root {
+    --colorW: #ffffff;
+    --color0: #e9e9e9;
+    --color1: #102e69;
+    --color2: #1c449c;
+    --color3: #09214f;
+    --color4: #101042;
+    --color5: #b0b0ff;
+    --color6: #2a9efd;
+    --color7: #1977c4;
+    --color8: #dff3ff;
+    --color9: #505050;
+    --color10: #313131;
+    --color11: #c2e4ff;
+    --color12: #131313;
+    
+
+    --color_b1: #0aa531;
+    --color_b2: #3371e4;
+    --color_b3: #b1111e;
+
+    --color_border: #cacaca;
+}

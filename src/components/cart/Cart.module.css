@@ -1,0 +1,122 @@
+.principalContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: 20px;
+    background-color: var(--color1);
+    border-top: 6px solid var(--color7);
+    border-radius: 10px;
+}
+
+.titleCart {
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.productCard {
+    display: grid;
+    grid-template-columns: 180px 1fr 80px;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid var(--color7);
+    background-color: var(--colorW);
+}
+
+.imageContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imageContainer img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.infoContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.infoContainer h3 {
+    margin: 0;
+    color: var(--color10);
+}
+
+.infoContainer p {
+    margin: 0;
+    color: var(--color1);
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.totalCart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+
+    div {
+        display: flex;
+        gap: 20px;
+        padding: 10px;
+        text-align: center;
+    }
+}
+
+.principalContainer2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    div {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        margin: 20px;
+        width: 380px;
+        background-color: var(--color1);
+        border-top: 6px solid var(--color7);
+        border-radius: 10px;
+    }
+}
+
+
+/*************** Responsive ***************/
+@media (max-width: 768px) {
+
+    .productCard {
+        grid-template-columns: 100px 1fr;
+        grid-template-areas:
+            "img info"
+            "btn btn";
+    }
+
+    .imageContainer {
+        grid-area: img;
+    }
+
+    .infoContainer {
+        grid-area: info;
+    }
+
+    .buttonContainer {
+        grid-area: btn;
+        justify-content: flex-end;
+        margin-top: 10px;
+    }
+
+}
