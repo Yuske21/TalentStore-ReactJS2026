@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nombre": "Sofia Montana",
+        "email": "sofia.montana@gmail.com",
+        "puesto": "Recepcionista",
+        "imagen": "/images/employees/avatar1.jpg"
+    },
+    {   "id": 2,
+        "nombre": "Martin Romano",
+        "email": "martin.romano@gmail.com",
+        "puesto": "Gerente",
+        "imagen": "/images/employees/avatar2.jpg"
+    },
+    {   "id": 3,    
+        "nombre": "Luisana Nantes",
+        "email": "luisana.nantes@gmail.com",
+        "puesto": "CEO",
+        "imagen": "/images/employees/avatar3.jpg"
+    },
+    {   "id": 4,
+        "nombre": "Nicolas Samuel",
+        "email": "nicolas.samuel@gmail.com",
+        "puesto": "Supervisor",
+        "imagen": "/images/employees/avatar4.jpg"
+    }
+]

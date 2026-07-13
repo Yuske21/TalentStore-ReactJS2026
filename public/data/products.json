@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "nombre": "Camara Instantanea Fujifilm Instax Mini 12 Oficial +30 Fotos",
+        "precio": 280000,
+        "stock": 22,
+        "imagen": "/images/products/CamaraInstantanea.png",
+        "destacado": true,
+        "descuento": 20
+    },
+    {
+        "id": 2,
+        "nombre": "Camara Nikon D7500 Ar Con Lente 18-140mm",
+        "precio": 2900000,
+        "stock": 2,
+        "imagen": "/images/products/CamaraNikon.webp",
+        "destacado": false,
+        "descuento": 0        
+    },
+    {
+        "id": 3,
+        "nombre": "Monitor Gamer Asus Rog Strix 27 Gaming Qhd Oled 240hz 0.03ms Hdr10 XG27AQDMG Color Negro",
+        "precio": 1650000,
+        "stock": 2,
+        "imagen": "/images/products/MonitorAsus.jpg",
+        "destacado": true,
+        "descuento": 10
+    },
+    {
+        "id": 4,
+        "nombre": "Monitor Gamer Ktc 27 2k WQHD 2560x1440 180hz Curvo 1500r 1Ms HDR10 Freesync Premium Negro",
+        "precio": 360000,
+        "stock": 6,
+        "imagen": "/images/products/MonitorCurvo.jpg",
+        "destacado": false,
+        "descuento": 0
+    },
+    {
+        "id": 5,
+        "nombre": "Mouse Gamer Onikuma CW902 RGB 6000 DPI USB Sensor Alta Precision 6 Niveles DPI Programable PC Laptop",
+        "precio": 19000,
+        "stock": 13,
+        "imagen": "/images/products/Mouse.jpg",
+        "destacado": true,
+        "descuento": 12
+    },
+    {
+        "id": 6,
+        "nombre": "Notebook Lenovo Thinkpad E16 G3 Ryzen 7 250 32gb 512gb W11h Negro",
+        "precio": 3300000,
+        "stock": 5,
+        "imagen": "/images/products/NotebookPro.jpeg",
+        "destacado": false,
+        "descuento": 0
+    },
+    {
+        "id": 7,
+        "nombre": "Teclado Gamer Machenike K500b-b87 Rgb Qwerty Switch Red Switch Red - Gris Y Blanco Inglés Internacional",
+        "precio": 39000,
+        "stock": 7,
+        "imagen": "/images/products/TecladoMecanico.jpg",
+        "destacado": true,
+        "descuento": 12
+    },
+    {
+        "id": 8,
+        "nombre": "Windows 11 Pro 1 Pc - Entrega Digital - Licencia",
+        "precio": 35000,
+        "stock": 25,
+        "imagen": "/images/products/windows11.jpg",
+        "destacado": false,
+        "descuento": 18
+    }
+]
