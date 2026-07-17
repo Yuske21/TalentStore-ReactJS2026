@@ -20,7 +20,7 @@ const ProductManagement = () => {
     };
 
     const [datosForm, setDatosForm] = useState(estadoInicialForm);
-
+    
     const [imagenFile, setImagenFile] = useState(null);
 
     const [loading, setLoading] = useState(false);

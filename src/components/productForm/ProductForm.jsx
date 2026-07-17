@@ -17,7 +17,7 @@ export function ProductForm({ datosForm, manejarCambio, manejarCambioImagen, man
                         <input
                             type="number"
                             placeholder="Ej: 20"
-                            name="idProducto" // Atributo clave para identificar el input                            
+                            name="id" // Atributo clave para identificar el input                            
                             value={datosForm.id}
                             onChange={manejarCambio}
                             required
@@ -71,7 +71,7 @@ export function ProductForm({ datosForm, manejarCambio, manejarCambioImagen, man
                         <label>Detalle: </label>
                         <input
                             type="text"
-                            placeholder="Ej: 5"
+                            placeholder="Descripcion..."
                             name="detalle"
                             value={datosForm.detalle}
                             onChange={manejarCambio}
